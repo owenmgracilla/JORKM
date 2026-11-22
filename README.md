@@ -1,43 +1,17 @@
+# Score/Entry System QA Task — Jira 1.07
 
-# JORKM
+## Files
 
-## Project Repository
+* `test_plan.md` — system test plan and sample test cases.
 
-This repository contains the source code, Prolog rules, grammar, tests, documentation, and reports for the JORKM project.
+* `test-data/fictional_entries.csv` — 20 fictional entries with dates and tags.
 
-## Team Members
+* `test-cases/access_test_table.csv` — spreadsheet-friendly access test table.
 
-1. Mark Kenneth Ferreras
-2. John Mitch Carlo Gallano
-3. Reincyl Gersalia
-4. Kervie Haja
-5. Owen Gracilla
+* `test-cases/access_test_table.md` — readable Markdown copy of the access table.
 
-## Folder Structure
+## Important
 
-- `src/` - Source code
-- `prolog/` - Prolog rules
-- `grammar/` - Grammar files
-- `tests/` - Test files
-- `docs/` - Documentation
-- `reports/` - Project reports
+The six access scenarios here are proposed examples, not verified handout scenarios. Confirm actual access rules, roles, writing modes, and release-date behavior with the developer before running tests.
 
-## Branching Convention
-
-- `main` - Main branch for stable project files.
-- `feature/` - Branch for developing new features.
-- `fix/` - Branch for fixing errors or issues.
-
-All changes should be committed to the appropriate branch before merging into `main`.
-
-## Commit Message Convention
-
-Use the following format:
-
-`type: short description`
-
-Examples:
-- `feat: add new feature`
-- `fix: correct project error`
-- `docs: update documentation`
-- `test: add test cases`
+All names, organizations, topics, and entry contents are fictional. Do not use this dataset in production.
