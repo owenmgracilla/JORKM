@@ -1,1 +1,12 @@
-
+{
+“policy_name”: “JORKM Sample Storage Policy”,
+“version”: “1.0”,
+“description”: “Fictional policy for testing the JORKM hash-chained storage system.”,
+“rules”: {
+“storage_mode”: “append_only”,
+“hash_algorithm”: “SHA-256”,
+“allow_record_deletion”: false,
+“verify_hash_chain”: true,
+“preserve_record_order”: true
+}
+}
