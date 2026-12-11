@@ -1,1 +1,23 @@
-
+[
+{
+“record_id”: “JORKM-001”,
+“owner”: “Alex Rivera”,
+“item”: “Laptop”,
+“category”: “Electronics”,
+“status”: “stored”
+},
+{
+“record_id”: “JORKM-002”,
+“owner”: “Jamie Cruz”,
+“item”: “Notebook”,
+“category”: “School Supplies”,
+“status”: “stored”
+},
+{
+“record_id”: “JORKM-003”,
+“owner”: “Taylor Santos”,
+“item”: “USB Drive”,
+“category”: “Electronics”,
+“status”: “stored”
+}
+]
