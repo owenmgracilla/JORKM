@@ -3,6 +3,9 @@
 
 
 ## 1.06 Design Wireframes and User Flows
+Design Documentation
+
+The following links contain the wireframes, user flows, high-fidelity screens, and interface designs for the JORKM project.
 
 ## Design Links
 
